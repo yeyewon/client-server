@@ -1,0 +1,11 @@
+.header{margin: 30px auto;}
+.header a{margin: 0 20px; text-decoration: none; color: black;}
+.header a:hover{color: blue;}
+
+/* 상품 목록 */
+.product-list{margin: 30px auto; width: 80%;}
+.product-list h2{margin: 20px;}
+.product-list table{width: 80%; margin: 10px auto; border-collapse: collapse;}
+.product-list table th, 
+.product-list table td{border: 1px solid #ccc; padding: 10px; text-align: center;}
+.product-list thead{background-color: #f0f0f0;}
